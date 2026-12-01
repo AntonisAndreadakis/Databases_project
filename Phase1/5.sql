@@ -641,7 +641,7 @@ select * from "hotelbooking" rb WHERE rb."idhotelbooking"=105;
 
 select * from "Transaction" tr WHERE tr.idhotelbooking=105
 
-select rb.checkin-rb.checkin from "roombooking" rb WHERE rb."hotelbookingID"=105;
+select rb.checkout - rb.checkin from "roombooking" rb WHERE rb."hotelbookingID"=105;
 
 
 

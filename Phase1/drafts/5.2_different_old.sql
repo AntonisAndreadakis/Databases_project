@@ -94,7 +94,8 @@ IF (TG_OP = 'UPDATE') THEN
 			WHERE "idhotelbooking"=NEW."idhotelbooking";
 		END IF;
 	ELSE
-		UPDATE "hotelbooking" SET totalamount=NEW.totalamount, paymethod=NEW.paymethod, status=NEW.status, payed=NEW.payed;
+		UPDATE "hotelbooking" SET totalamount=NEW.totalamount, paymethod=NEW.paymethod, status=NEW.status, payed=NEW.payed
+		WHERE "idhotelbooking"=NEW."idhotelbooking";
 	END IF;
 ELSIF (TG_OP = 'DELETE') THEN
 	IF(OLD.cancellationdate < current_date) THEN
